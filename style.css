@@ -1,0 +1,499 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:black;
+    color:white;
+    overflow:hidden;
+}
+
+.hidden{
+    display:none !important;
+}
+
+.tap-info{
+    margin-top:25px;
+    opacity:.6;
+    font-size:.9rem;
+}
+
+.intro{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:#000;
+}
+
+.gradient{
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,rgba(255,0,80,.5) 0%,rgba(255,0,0,.2) 35%,transparent 70%);
+    filter:blur(80px);
+    animation:pulse 6s infinite alternate;
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+}
+
+.small-text{
+    opacity:.7;
+    margin-bottom:10px;
+}
+
+h1{
+    font-size:4rem;
+}
+
+.edition{
+    margin-top:10px;
+    opacity:.8;
+}
+
+button{
+    margin-top:40px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(90deg,#ff0055,#ff3366);
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.loading-screen,
+.music-screen,
+.photo-screen,
+.stats-screen,
+.gallery-screen,
+.cinema-screen,
+.badmovies-intro-screen,
+.badmovie-screen,
+.goodmovies-intro-screen,
+.goodmovie-screen,
+.movie-year-screen,
+.dragon-screen{
+    width:100vw;
+    height:100vh;
+    position:fixed;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.loading-screen{background:black;z-index:999;}
+
+.loading-content{
+    text-align:center;
+}
+
+.loading-small{
+    opacity:.7;
+    margin-bottom:15px;
+}
+
+.loading-content h2{
+    margin-bottom:30px;
+}
+
+.loading-bar{
+    width:300px;
+    height:8px;
+    background:rgba(255,255,255,.1);
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.loading-progress{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#ff0055,#ff3366);
+    animation:load 4s forwards;
+}
+
+.music-screen{background:linear-gradient(180deg,#170008,#000);z-index:1000;}
+
+.music-card{
+    width:350px;
+    text-align:center;
+}
+
+.album-cover{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(255,0,80,.3);
+    margin-bottom:25px;
+}
+
+.top-text,.artist,.play-time,.photo-small,.stats-small,.cinema-small{
+    opacity:.7;
+}
+
+.top-text{margin-bottom:10px;}
+.artist{margin-top:5px;margin-bottom:25px;}
+
+.music-bar{
+    width:100%;
+    height:6px;
+    background:rgba(255,255,255,.1);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.music-progress{
+    width:72%;
+    height:100%;
+    background:linear-gradient(90deg,#ff0055,#ff3366);
+}
+
+.play-time{margin-top:10px;}
+
+.photo-screen{background:black;z-index:1001;}
+
+.photo-content,
+.stats-content,
+.gallery-content,
+.cinema-content,
+.movie-content{
+    width:90%;
+    max-width:500px;
+    text-align:center;
+}
+
+.favorite-photo{
+    width:100%;
+    border-radius:25px;
+    margin:25px 0;
+    box-shadow:0 0 40px rgba(255,0,80,.3);
+}
+
+.photo-description{
+    margin-top:10px;
+    opacity:.8;
+}
+
+.stats-screen{background:linear-gradient(180deg,#1a000a,#000);z-index:1002;}
+
+.stat-card{
+    margin-bottom:35px;
+}
+
+.stat-card h1{
+    font-size:4rem;
+    color:#ff3366;
+}
+
+.stat-card p{
+    opacity:.85;
+}
+
+.gallery-screen{background:linear-gradient(180deg,#140007,#000);z-index:1003;}
+
+.gallery-counter{
+    opacity:.7;
+    margin-bottom:15px;
+}
+
+.gallery-image{
+    width:100%;
+    max-height:65vh;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(255,0,80,.35);
+    margin-bottom:20px;
+}
+
+.gallery-text{
+    font-size:1.1rem;
+    line-height:1.5;
+}
+
+.cinema-screen{background:linear-gradient(180deg,#22000f,#000);z-index:1004;}
+.badmovies-intro-screen{background:linear-gradient(180deg,#240008,#000);z-index:1005;}
+.badmovie-screen{background:linear-gradient(180deg,#200008,#000);z-index:1006;}
+.goodmovies-intro-screen{background:linear-gradient(180deg,#001f12,#000);z-index:1007;}
+.goodmovie-screen{background:linear-gradient(180deg,#001a10,#000);z-index:1008;}
+.movie-year-screen{background:linear-gradient(180deg,#2b1800,#000);z-index:1009;}
+.dragon-screen{background:linear-gradient(180deg,#001a2b,#000);z-index:1010;}
+
+.movie-rank{
+    font-size:2rem;
+    color:#ff3366;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.goodmovie-screen .movie-rank{
+    color:#26ff8a;
+}
+
+.movie-year-screen .movie-rank{
+    color:#ffd166;
+}
+
+.dragon-screen .movie-rank{
+    color:#66d9ff;
+}
+
+.movie-poster{
+    width:75%;
+    max-width:300px;
+    max-height:55vh;
+    object-fit:cover;
+    border-radius:22px;
+    box-shadow:0 0 40px rgba(255,0,80,.35);
+    margin-bottom:22px;
+}
+
+.big-poster{
+    max-width:330px;
+    max-height:58vh;
+}
+
+.goodmovie-screen .movie-poster{
+    box-shadow:0 0 40px rgba(38,255,138,.25);
+}
+
+.movie-year-screen .movie-poster{
+    box-shadow:0 0 45px rgba(255,209,102,.3);
+}
+
+.dragon-screen .movie-poster{
+    box-shadow:0 0 45px rgba(102,217,255,.3);
+}
+
+.movie-content h2{
+    font-size:1.6rem;
+    margin-bottom:12px;
+}
+
+.movie-comment{
+    opacity:.85;
+    line-height:1.5;
+}
+
+@keyframes pulse{
+    from{transform:scale(1);}
+    to{transform:scale(1.2);}
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes load{
+    from{width:0%;}
+    to{width:100%;}
+}
+/* TOP SONGS */
+
+.top-songs-intro-screen{
+    width:100vw;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #170008,
+        #000
+    );
+
+    z-index:1011;
+}
+
+.top-song-screen{
+    width:100vw;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #1f0010,
+        #000
+    );
+
+    z-index:1012;
+}
+
+.top-song-content{
+    width:90%;
+    max-width:500px;
+
+    text-align:center;
+}
+
+.song-rank{
+    font-size:2.3rem;
+    font-weight:700;
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+}
+
+.song-cover{
+    width:100%;
+    max-width:320px;
+
+    border-radius:25px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 0 40px rgba(255,0,80,.35);
+}
+
+.song-artist{
+    opacity:.7;
+
+    margin-top:8px;
+    margin-bottom:20px;
+}
+
+.song-phrase{
+    font-size:1.1rem;
+    line-height:1.6;
+
+    opacity:.9;
+
+    margin-bottom:25px;
+}
+
+/* TELAS FINAIS */
+
+.final-message-screen{
+    width:100vw;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #1a000a,
+        #000
+    );
+
+    z-index:1013;
+}
+
+.final-thanks-screen{
+    width:100vw;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #260010,
+        #000
+    );
+
+    z-index:1014;
+}
+
+.final-end-screen{
+    width:100vw;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:radial-gradient(
+        circle,
+        rgba(255,0,80,.25),
+        #000 65%
+    );
+
+    z-index:1015;
+}
+
+.final-content{
+    width:90%;
+    max-width:600px;
+
+    text-align:center;
+
+    animation:fadeIn 1.5s ease;
+}
+
+.final-content h1{
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+.final-content h2{
+    font-size:2rem;
+    margin:25px 0;
+    color:#ff4d88;
+}
+
+.final-content p{
+    font-size:1.15rem;
+    line-height:1.7;
+    opacity:.9;
+    margin-bottom:25px;
+}
+
+#restartButton{
+    margin-top:30px;
+}

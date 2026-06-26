@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Wrapped</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="intro">
+        <div class="gradient"></div>
+
+        <div class="content">
+            <p class="small-text">2026 Wrapped</p>
+            <h1>Our Wrapped ❤️</h1>
+            <p class="edition">Giulia Edition</p>
+            <button id="startButton">Começar</button>
+            <audio id="music" src="musicas/musicas top 10/velha-infancia.mp3"></audio>
+            <audio id="topSongAudio"></audio>
+        </div>
+    </section>
+
+    <section class="loading-screen hidden">
+        <div class="loading-content">
+            <p class="loading-small">Preparando sua retrospectiva...</p>
+            <h2>Analisando seus melhores momentos ❤️</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="music-screen hidden">
+        <div class="music-card">
+            <img src="fotos/capa.jpg" class="album-cover">
+            <p class="top-text">Sua música do ano 🎵</p>
+            <h2>Velha Infância</h2>
+            <p class="artist">Tribalistas</p>
+            <div class="music-bar"><div class="music-progress"></div></div>
+            <p class="play-time">3:58</p>
+            <p class="tap-info">Toque na tela para continuar →</p>
+        </div>
+    </section>
+
+    <section class="photo-screen hidden">
+        <div class="photo-content">
+            <p class="photo-small">Seu momento favorito 📸</p>
+            <img src="fotos/capa.jpg" class="favorite-photo">
+            <h2>Um dos nossos melhores momentos ❤️</h2>
+            <p class="photo-description">E esse foi só o começo...</p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="stats-screen hidden">
+        <div class="stats-content">
+            <p class="stats-small">Alguns números importantes ❤️</p>
+
+            <div class="stat-card"><h1>1</h1><p>Pessoa favorita no mundo</p></div>
+            <div class="stat-card"><h1>100%</h1><p>Das minhas músicas me lembram você</p></div>
+            <div class="stat-card"><h1>∞</h1><p>Motivos para te amar</p></div>
+
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="gallery-screen hidden">
+        <div class="gallery-content">
+            <p class="gallery-counter" id="galleryCounter">1 / 17</p>
+            <img src="fotos/foto1.jpg" id="galleryImage" class="gallery-image">
+            <p class="gallery-text" id="galleryText">Um momento que eu guardaria para sempre ❤️</p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="cinema-screen hidden">
+        <div class="cinema-content">
+            <p class="cinema-small">Nosso Ano no Cinema 🍿</p>
+            <h1>🎬</h1>
+
+            <div class="stat-card"><h1>∞</h1><p>Cookies compartilhados</p></div>
+            <div class="stat-card"><h1>1</h1><p>Pessoa favorita para ir ao cinema</p></div>
+            <div class="stat-card"><h1>❤️</h1><p>Melhor companhia de todas</p></div>
+
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="badmovies-intro-screen hidden">
+        <div class="cinema-content">
+            <p class="cinema-small">😱 Filmes Horríveis</p>
+            <h1>Top 5</h1>
+            <p class="photo-description">Porque nem todo filme merece 5 estrelas 😂</p>
+            <p class="tap-info">Toque para começar →</p>
+        </div>
+    </section>
+
+    <section class="badmovie-screen hidden">
+        <div class="movie-content">
+            <p class="movie-rank" id="badMovieRank">#5</p>
+            <img id="badMoviePoster" class="movie-poster" src="fotos/filmes/verao-passado.jpg">
+            <h2 id="badMovieTitle">Eu Sei o Que Vocês Fizeram no Verão Passado</h2>
+            <p id="badMovieComment" class="movie-comment">Começamos com um que ainda dava para sobreviver 😂</p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="goodmovies-intro-screen hidden">
+        <div class="cinema-content">
+            <p class="cinema-small">🔥 Filmes Muito Bons</p>
+            <h1>Top 5</h1>
+            <p class="photo-description">Os que realmente valeram o ingresso 🍿❤️</p>
+            <p class="tap-info">Toque para começar →</p>
+        </div>
+    </section>
+
+    <section class="goodmovie-screen hidden">
+        <div class="movie-content">
+            <p class="movie-rank" id="goodMovieRank">#5</p>
+            <img id="goodMoviePoster" class="movie-poster" src="fotos/filmes/para-sempre-medo.jpg">
+            <h2 id="goodMovieTitle">Para Sempre Medo</h2>
+            <p id="goodMovieComment" class="movie-comment">Esse já começou a salvar nossas idas ao cinema 🍿</p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="movie-year-screen hidden">
+        <div class="movie-content">
+            <p class="movie-rank">🏆 Filme do Ano</p>
+            <img class="movie-poster big-poster" src="fotos/filmes/faca-ela-voltar.jpg">
+            <h2>Faça Ela Voltar</h2>
+            <p class="movie-comment">
+                ⭐ Nota do casal:<br>
+                11/10<br><br>
+                Esse a gente recomenda pra todo mundo.<br><br>
+                (Melhor que Weapons 😌🍿)
+            </p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="dragon-screen hidden">
+        <div class="movie-content">
+            <p class="movie-rank" id="dragonTitle">🐉 Há 1 Ano Eu Estava Com Você</p>
+            <img id="dragonPoster" class="movie-poster big-poster" src="fotos/filmes/dragao.jpg">
+            <h2 id="dragonMainText">Como Treinar o Seu Dragão</h2>
+            <p id="dragonSubText" class="movie-comment">Dia dos Namorados ❤️</p>
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="top-songs-intro-screen hidden">
+        <div class="top-song-content">
+            <p class="top-text">🎵 Nossas músicas</p>
+            <h1>Top Songs</h1>
+            <p class="photo-description">As músicas de momentos nossos ❤️</p>
+            <p class="tap-info">Toque para começar →</p>
+        </div>
+    </section>
+
+    <section class="top-song-screen hidden">
+        <div class="top-song-content">
+            <p class="song-rank" id="songRank">#10</p>
+            <img id="songCover" class="song-cover" src="fotos/musicas/dreams.jpg">
+            <h2 id="songTitle">Dreams</h2>
+            <p id="songArtist" class="song-artist">Fleetwood Mac</p>
+            <p id="songPhrase" class="song-phrase">Essa eu ja te dei</p>
+
+            <div class="music-bar">
+                <div class="music-progress"></div>
+            </div>
+
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="final-message-screen hidden">
+        <div class="final-content">
+            <h1>📸 🎬 🎵</h1>
+
+            <p>
+                Fotos.<br>
+                Filmes.<br>
+                Músicas.
+            </p>
+
+            <p>
+                Os melhores momentos sempre<br>
+                tinham uma coisa em comum:
+            </p>
+
+            <h2>você. ❤️</h2>
+
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="final-thanks-screen hidden">
+        <div class="final-content">
+            <h1>Our Wrapped ❤️</h1>
+            <p>Giulia Edition</p>
+
+            <p>
+                Obrigado por fazer parte<br>
+                dos meus melhores momentos.
+            </p>
+
+            <h2>Feliz Dia dos Namorados ❤️</h2>
+
+            <p class="tap-info">Toque para continuar →</p>
+        </div>
+    </section>
+
+    <section class="final-end-screen hidden">
+        <div class="final-content">
+            <h1>Fim do Wrapped...</h1>
+
+            <h2>mas não da nossa história ❤️</h2>
+
+            <p>Te amo ❤️</p>
+
+            <button id="restartButton">↺ Ver novamente</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
